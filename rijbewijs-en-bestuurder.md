@@ -44,12 +44,18 @@
 
 ## Beginnend bestuurder
 
-- Rijbewijs gehaald op je 16e: 7 jaar.
-- Rijbewijs gehaald op je 17e: 
-    - Alleen AM → 7 jaar
-    - AM + B op je 17e → 5 jaar
-    - Alleen B op je 17e → 5 jaar
-- Rijbewijs gehaald op 18 jarige leeftijd of ouder: 5 jaar.
+### Mijn eerste rijbewijs is voor de auto (B)
+Welke leeftijd had je toen je het rijbewijs haalde?
+
+ - 16 jaar: Je bent 7 jaar een beginnend bestuurder.
+ - 17 jaar of 18+: Je bent 5 jaar een beginnend bestuurder.
+
+### Mijn eerste rijbewijs is voor de bromfiets (AM) of trekker (T)
+Welke leeftijd had je toen je het rijbewijs haalde?
+
+ - 16 jaar = 7 jaar beginnend bestuurder
+ - 17 jaar = 7 jaar beginnend bestuurder, Haal je in dat jaar op je 17e ook rijbewijs B? Op dat moment ben je 5 jaar beginnend bestuurder. Haal je op of na je 18e ook je autorijbewijs? Dan blijf je 7 jaar beginnend bestuurder vanaf het moment waarop het bromfietsrijbewijs of trekkerrijbewijs is afgegeven.
+ -  18 jaar =  Je bent 5 jaar een beginnend bestuurder.
 
 ## Pauze nemen
 
