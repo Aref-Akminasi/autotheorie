@@ -1,0 +1,88 @@
+[Terug](./index.md)
+
+# Soorten Rijbewijs
+
+- (A) Motor
+- (AM) Bromfiets, snorfiets en brommobiel
+- (B) Personenauto
+- (C) Vrachtauto
+- (D) Bus
+- (T) Trekker
+
+## Rijbewijs B
+
+- Voor het besturen van een personenauto
+- 10 jaar geldig
+- Max gewicht van auto 3500KG
+- Aanhangwagen trekken met Max gewicht 750KG
+- Aanhangwagen zwaarder dan 750KG trekken is mogelijk, mits de totale gewicht van (aanhangwagen + auto) niet boven de 3500KG is
+- Max 8 passagiers + 1 bestuurder (totaal 9)
+- Je mag met rijbewijs B personenauto, snorfiets, bromfiets en brommobiel besturen
+- Vanaf 16 jaar mag je je theorieexamen afleggen.
+- Vanaf 17 jaar mag je je praktijkexamen afleggen.
+- Als je 17 jaar bent dan moet je tot je 18e alleen met iemand rijden naast je die ouder is dan 27 jaar en langer dan 5 jaar rijbewijs B heeft.
+- Als je hebt afgereden in een automaat auto dan mag je niet met een handgeschakelde auto rijden.
+
+## Verplichte documenten Auto
+
+- Je auto moet op naam zetten in het kentekenregister
+- De eigenaar ontvangt een kentekenbewijs
+- De auto krijgt een voertuigidentificatienummer die op de kentekenbewijs staat
+- Een auto moet een kentekenplaat hebben
+
+- ![kenteken](./images/3.png)
+
+## Auto verzekeringen
+
+- WA (Wettelijk aansprakelijk): verzekert de schade die je auto veroorzaakt aan anderen, maar niet de schade van je eigen voertuig.
+- Beperkt Casco: verzekert de schade aan de anderen en ook aan je eigenauto als het buiten jouw schuld is (onweer, dieren, brand, diefstal, etc).
+- All Risk: verzekert de schade aan anderen en aan je voertuig als het ook je eigen schuld is.
+- Minimaal WA verzekering hebben is verplicht
+- Het hebben van een Europees Schadeformulier bij zich is niet verplicht, maar wel handig
+
+# Bestuurder
+
+## Beginnend bestuurder
+
+- Rijbewijs gehaald op je 16e: 7 jaar.
+- Rijbewijs gehaald op je 17e: 
+    - Alleen AM → 7 jaar
+    - AM + B op je 17e → 5 jaar
+    - Alleen B op je 17e → 5 jaar
+- Rijbewijs gehaald op 18 jarige leeftijd of ouder: 5 jaar.
+
+## Pauze nemen
+
+- Na 2 uur rijden is aanbevolen om een pauze van 15 minuten te nemen
+
+## Alcohol gebruik
+
+- Een beginnend bestuurder mag maximaal 0.2 promille alcohol in bloed hebben (= 1 bier)
+- Een ervaren bestuurder mag maximaal 0.5 promille alcohol in bloed hebben (= 2 bier)
+- Het duurt 1.5 uur om in jouw bloed alcohol van 1 standaard glas alcohol af te breken
+- Je mag een blaastest NIET weigeren
+
+## Medecijnen
+
+- Heeft het medecijn een gele sticker dan is het afgeraden om te gaan rijden
+- Heeft het medecijn een rode sticker dan is het verboden om te gaan rijden
+
+## Straffen
+
+- Bij 30km/u sneller dan de maximumsnelheid binnen de bebouwde kom kan je rijbewijs worden ingevorderd.
+- Bij 50km/u sneller dan de maximumsnelheid buiten de bebouwde kom kan je rijbewijs worde ingevorderd.
+- De eigenaar en de bestuurder zijn strafbaar als op de weg een wedstrijd wordt gehouden.
+- Je telefoon in je hand hebben tijden het rijden is verboden.
+- Rijverbod (max 24 uur): je mag niks besturen ook geen fiets.
+- Rijontzegging: je mag geen voertuigen besturen waar je een rijbewijs nodig hebt, je mag geen rijlessen nemen, fietsen mag wel
+- Educatieve Maatregel (verplichte cursus):
+    - EMG (Educatieve Maatregel Gedrag en Verkeer)
+    - EMA (Educatieve Maatregel Alcohol en Verkeer)
+    - EMD (Educatieve Maatregel Drugs en Verkeer)
+
+### Voorbeeld vragen
+
+- De auto en aanhangwagen hebben samen een massa gewicht van 3200KG. De auto weegt 2350KG en de aanhangwagen 850KG. Mag je deze aanhangwagen trekken met het rijbewijs B? Antwoord = JA
+- Welk rijbewijs heb je nodig voor een motorvoertuig met een massa hoger dan 3500KG? Antwoord = Rijbewijs C
+- Welk rijbewijs heb je nodig voor het besturen van een voertuig met meer dan 8 passigeers? Antwoord = Rijbewijs D
+- Welk rijbewijs heb je nodig voor het besturen van een motor met een zijspan? Antwoord = Rijbewijs A

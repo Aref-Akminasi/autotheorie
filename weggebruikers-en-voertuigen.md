@@ -1,0 +1,40 @@
+[Terug](./index.md)
+
+# Het Verkeer
+
+- Het verkeer = Alle weggebruikers
+- Alle weggebruikers = bestuurders + voetgangers
+
+## Bestuurders voorbeelden
+
+- Personenauto
+- Scooter
+- Persoon die loopt met een paard
+- Op de E-bike rijden
+- Gehandicap voertuig (Als hij op de rijbaan rijdt)
+
+## Voetgangers voorbeelden
+
+- Skeelers
+- Iemand die loopt met een fiets
+- Met de E-Bike lopen
+Gehandicap voertuig (Als hij op de voetpad rijdt)
+
+![bestuurders,voetgangers](./images/1.png)
+
+## Motovoertuigen
+
+- Personenauto
+- Motor
+- Vrachtwagen
+- Trekker
+
+## Niet-motorvoertuigen
+
+- Tram
+- Fiets
+- Snorfiets
+- Bromfiets
+- Brommobiel
+
+![motorvoertuig,niet-motorvoertuig](./images/2.png)
