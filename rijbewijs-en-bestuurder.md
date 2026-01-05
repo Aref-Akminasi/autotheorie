@@ -45,17 +45,19 @@
 ## Beginnend bestuurder
 
 ### Mijn eerste rijbewijs is voor de auto (B)
+
 Welke leeftijd had je toen je het rijbewijs haalde?
 
- - 16 jaar: Je bent 7 jaar een beginnend bestuurder.
- - 17 jaar of 18+: Je bent 5 jaar een beginnend bestuurder.
+- 16 jaar: Je bent 7 jaar een beginnend bestuurder.
+- 17 jaar of 18+: Je bent 5 jaar een beginnend bestuurder.
 
 ### Mijn eerste rijbewijs is voor de bromfiets (AM) of trekker (T)
+
 Welke leeftijd had je toen je het rijbewijs haalde?
 
- - 16 jaar = 7 jaar beginnend bestuurder
- - 17 jaar = 7 jaar beginnend bestuurder, Haal je in dat jaar op je 17e ook rijbewijs B? Op dat moment ben je 5 jaar beginnend bestuurder. Haal je op of na je 18e ook je autorijbewijs? Dan blijf je 7 jaar beginnend bestuurder vanaf het moment waarop het bromfietsrijbewijs of trekkerrijbewijs is afgegeven.
- -  18 jaar =  Je bent 5 jaar een beginnend bestuurder.
+- 16 jaar = 7 jaar beginnend bestuurder
+- 17 jaar = 7 jaar beginnend bestuurder, Haal je in dat jaar op je 17e ook rijbewijs B? Op dat moment ben je 5 jaar beginnend bestuurder. Haal je op of na je 18e ook je autorijbewijs? Dan blijf je 7 jaar beginnend bestuurder vanaf het moment waarop het bromfietsrijbewijs of trekkerrijbewijs is afgegeven.
+- 18 jaar = Je bent 5 jaar een beginnend bestuurder.
 
 ## Pauze nemen
 
@@ -82,11 +84,11 @@ Welke leeftijd had je toen je het rijbewijs haalde?
 - Rijverbod (max 24 uur): je mag niks besturen ook geen fiets.
 - Rijontzegging: je mag geen voertuigen besturen waar je een rijbewijs nodig hebt, je mag geen rijlessen nemen, fietsen mag wel
 - Educatieve Maatregel (verplichte cursus):
-    - EMG (Educatieve Maatregel Gedrag en Verkeer)
-    - EMA (Educatieve Maatregel Alcohol en Verkeer)
-    - EMD (Educatieve Maatregel Drugs en Verkeer)
+  - EMG (Educatieve Maatregel Gedrag en Verkeer)
+  - EMA (Educatieve Maatregel Alcohol en Verkeer)
+  - EMD (Educatieve Maatregel Drugs en Verkeer)
 
-### Voorbeeld vragen
+# Voorbeeld vragen
 
 - De auto en aanhangwagen hebben samen een massa gewicht van 3200KG. De auto weegt 2350KG en de aanhangwagen 850KG. Mag je deze aanhangwagen trekken met het rijbewijs B? Antwoord = JA
 - Welk rijbewijs heb je nodig voor een motorvoertuig met een massa hoger dan 3500KG? Antwoord = Rijbewijs C
