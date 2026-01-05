@@ -18,6 +18,7 @@
 ## Mistachterlicht
 
 - Bij zicht minder dan 50m
+- Het mistachterlicht mag u alleen gebruiken bij mist of sneeuwval waardoor het zicht minder is dan 50 meter.
 - Niet voeren bij regen, dan krijg je rem effect
 
 ## Mistvoorlicht
@@ -42,23 +43,31 @@
 ## Overige lichten die de auto verplicht moet hebben
 
 - 2 rode achterlichten
-- 2 rode of gele remlichten
-- 1 rode remlicht in het midden boven van achteruit
-- Witte kentekenplaatverlichting
 - 2 rode retroreflectoren
+- 1 rode remlicht in het midden boven van achteruit
+- 2 rode of gele remlichten
 - 2 wit of geel achteruitrijlicht
+- Witte kentekenplaatverlichting
 
 # Veiligheid in de auto
 
 ## Gordels
 
 - Moet 3 puntsgordel zijn en geen heupgordel
+- Als een zitplaats geen gordel heeft, dan is dat niet beschouwd als geen zitplaats
 - Elke auto is verplicht op elke zitplek een autogordel te hebben
 - Iedereen is verplicht om een gordel te dragen op de achterbank
-- Als een zitplaats geen gordel heeft, dan is dat niet beschouwd als geen zitplaats
+
+---
+
 - Volwassenen en kinderen groter dan 1.35m zijn verplicht om een gordel te dragen
+- Als de gordel tegen de hals komt, moet een zitverhoging worden gebruikt
 - Als de passigeer jonger is dan 18 en kleiner dan 1.35m dan moet hij in het kinderbeveliging systeem
 - Vanaf 12 jaar is een kind zelf verantwoordelijk voor het dragen van een gordel
+- Volwassenen die kleiner zijn dan 1.35 meter hoeven geen kinderzitje te gebruiken.
+
+---
+
 - Huisderen mogen los op de achterbak
 - Als een huisdier op een stoel zit dan moet hij een gordel dragen
 
@@ -111,8 +120,8 @@
 
 - Gebruik onder de 7 graden
 - min profieldiepte 4mm
-- Als je ze gebruikt bij zomer weer dan verbruik je meer brandstof
 - Als je ze gebruikt bij zomer dan krijg je een langere remweg
+- Als je ze gebruikt bij zomer weer dan verbruik je meer brandstof
 
 ## Alle seizonbanden
 
