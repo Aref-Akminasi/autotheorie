@@ -62,8 +62,8 @@
 
 - Volwassenen en kinderen groter dan 1.35m zijn verplicht om een gordel te dragen
 - Als de gordel tegen de hals komt, moet een zitverhoging worden gebruikt
-- Als de passigeer jonger is dan 18 en kleiner dan 1.35m dan moet hij in het kinderbeveliging systeem
 - Vanaf 12 jaar is een kind zelf verantwoordelijk voor het dragen van een gordel
+- Als de passigeer jonger is dan 18 en kleiner dan 1.35m dan moet hij in het kinderzitje systeem
 - Volwassenen die kleiner zijn dan 1.35 meter hoeven geen kinderzitje te gebruiken.
 
 ---
