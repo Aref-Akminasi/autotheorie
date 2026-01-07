@@ -39,6 +39,13 @@
 
 ![motorvoertuig,niet-motorvoertuig](./images/2.png)
 
+
+## Snorfiets
+
+- Scooter
+- Blauwe kenteken
+- Mag niet harder dan 45 km/u
+
 ## Speedpedelec
 
 - Helm dragen is verplicht
