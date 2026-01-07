@@ -18,7 +18,7 @@
 - Skeelers
 - Iemand die loopt met een fiets
 - Met de E-Bike lopen
-Gehandicap voertuig (Als hij op de voetpad rijdt)
+- Gehandicap voertuig (Als hij op de voetpad rijdt)
 
 ![bestuurders,voetgangers](./images/1.png)
 
@@ -38,3 +38,10 @@ Gehandicap voertuig (Als hij op de voetpad rijdt)
 - Brommobiel
 
 ![motorvoertuig,niet-motorvoertuig](./images/2.png)
+
+## Speedpedelec
+
+- Helm dragen is verplicht
+- Gele kenteken
+- Kan maximaal 45 km/u
+- Wordt gezien als een bromfiets

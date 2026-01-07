@@ -48,6 +48,7 @@
 - 2 rode of gele remlichten
 - 2 wit of geel achteruitrijlicht
 - Witte kentekenplaatverlichting
+- Dagrijverlichting
 
 # Veiligheid in de auto
 

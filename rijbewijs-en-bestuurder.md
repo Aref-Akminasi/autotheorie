@@ -3,7 +3,7 @@
 # Soorten Rijbewijs
 
 - (A) Motor
-- (AM) Bromfiets, snorfiets en brommobiel
+- (AM) snorfiets, bromfiets en brommobiel
 - (B) Personenauto
 - (C) Vrachtauto
 - (D) Bus
@@ -25,7 +25,7 @@
 
 ## Verplichte documenten Auto
 
-- Je auto moet op naam zetten in het kentekenregister
+- Je auto moet op je naam zetten in het kentekenregister
 - De eigenaar ontvangt een kentekenbewijs
 - De auto krijgt een voertuigidentificatienummer die op de kentekenbewijs staat
 - Een auto moet een kentekenplaat hebben
@@ -35,7 +35,7 @@
 ## Auto verzekeringen
 
 - WA (Wettelijk aansprakelijk): verzekert de schade die je auto veroorzaakt aan anderen, maar niet de schade van je eigen voertuig.
-- Beperkt Casco: verzekert de schade aan de anderen en ook aan je eigenauto als het buiten jouw schuld is (onweer, dieren, brand, diefstal, etc).
+- Beperkt Casco: verzekert de schade aan de anderen, en ook aan je eigenauto als het buiten jouw schuld is (onweer, dieren, brand, diefstal, etc).
 - All Risk: verzekert de schade aan anderen en aan je voertuig als het ook je eigen schuld is.
 - Minimaal WA verzekering hebben is verplicht
 - Het hebben van een Europees Schadeformulier bij zich is niet verplicht, maar wel handig
