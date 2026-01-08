@@ -64,6 +64,7 @@
 | ![b](./images/57.jpg) | Taperaansluiting                                                                                                    | Geeft aan dat 4 rijstroken worden gemerged tot 3 rijstroken                                                                                                                           |
 | ![b](./images/58.jpg) | Ruiterspad                                                                                                          | Als dit op de weg staat dan moet een ruiter gebruik maken van het pad en niet van de rijbaan                                                                                          |
 | ![b](./images/59.jpg) | Woonerf                                                                                                             | Wie mogen binnen een erf de weg over de volle breedte gebruiken? Voetgangers                                                                                                          |
+| ![b](./images/60.jpg) | Bebouwde kom                                                                                                        | Geeft dit bord een maximale snelheid aan? Ja 50km/h                                                                                                                                   |
 
 # Verkeerslichten
 
