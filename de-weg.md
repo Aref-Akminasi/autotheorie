@@ -54,7 +54,7 @@
 
 - Suggestie fietsstrook heeft geen fiets icoontje op de weg en is officieel geen fietsstrook
 - Als het fiets icoontje heeft dan is hij een fietsstrook en het maakt niet uit of hij onderbroken heeft of doorgetrooken streep.
-- Suggestie fietsstrook: auto’s mogen er volledig op rijden en parkeren
+- Suggestie fietsstrook: auto’s mogen er volledig op rijden en iemand uit laten stappen, stilstaan en parkeren
 - Fietsstrook: auto's mogen er alleen op rijden als het nodig is (bijv. voorsorteren of passeren)
 - Voorsorteren bij een fietsstrook met doorgetrokken streep: Zoveel mogelijk tegen de streep van een fietssuggestie strook met een doorgetrokken streep (je mag niet in dat geval op de fietsstrook zelf staan)
 - Voorsorteren bij een suggestiestrook: Zoveel mogelijk rechts op de fietssuggestiestrook met een onderbroken streep
