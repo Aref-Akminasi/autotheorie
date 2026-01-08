@@ -39,7 +39,6 @@
 
 ![motorvoertuig,niet-motorvoertuig](./images/2.png)
 
-
 ## Snorfiets
 
 - Scooter
@@ -52,3 +51,8 @@
 - Gele kenteken
 - Kan maximaal 45 km/u
 - Wordt gezien als een bromfiets
+
+## Ruiter
+
+- Een ruiter mag op de paard rijden in de berm en ook op de rijbaan
+- Als op de weg een 'ruiterspad' verkeersbord staat dan moet de ruiter alleen gebruik maken van de ruiterspad en niet van de rijbaan

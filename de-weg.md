@@ -49,3 +49,13 @@
 ### Lichten bij een spoor
 
 - Knipperende witte licht bij treinspoor, betekent dat de trein is gebaseerd, je mag dus doorrijden. Knipperend het licht rood? dan moet je direct stoppen
+
+### Suggestie fietsstrook vs fietsstrook
+
+- Suggestie fietsstrook heeft geen fiets icoontje op de weg en is officieel geen fietsstrook
+- Als het fiets icoontje heeft dan is hij een fietsstrook en het maakt niet uit of hij onderbroken heeft of doorgetrooken streep.
+- Suggestie fietsstrook: auto’s mogen er volledig op rijden en parkeren
+- Fietsstrook: auto's mogen er alleen op rijden als het nodig is (bijv. voorsorteren of passeren)
+- Voorsorteren bij een fietsstrook met doorgetrokken streep: Zoveel mogelijk tegen de streep van een fietssuggestie strook met een doorgetrokken streep (je mag niet in dat geval op de fietsstrook zelf staan)
+- Voorsorteren bij een suggestiestrook: Zoveel mogelijk rechts op de fietssuggestiestrook met een onderbroken streep
+- Voorsorteren bij een fietsstrook met een onderbroken streep: ga niet erop rijden standaard, je mag wel erop rijden als je wil voorsortren.
