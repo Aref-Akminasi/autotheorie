@@ -6,4 +6,4 @@
 
 - [De Auto](./de-auto.md)
 
-- [Verkeersborden](./verkeersborden.md)
+- [Verkeersborden, Matrixborden, verkeerslichten en verkeersregelaars](./verkeersborden.md)

@@ -14,6 +14,7 @@
 - Je mag niemand verblinden
 - Mag niet gebruikt worden in de tunnel
 - Mag niet gebruikt worden in de mist
+- Je mag met je grootlicht knipperen: als je tegenligger je verblindt of om gevaar af te wenden
 
 ## Mistachterlicht
 
@@ -161,8 +162,9 @@
 
 - De bandspanning moet je controleren voor het rijden en niet daarna
 
-## Ventieldop kleur
+## Ventieldop
 
+- Het doel van de ventieldop is om de spanning binnen het wiel te behouden
 - Een groene ventieldop op de band betekent dat de band is gevuld met stikstof (banden die gevuld zijn met stikstof houden langer de lucht vast dan een normale band)
 - Een zwarte ventieldop op de band betekent dat de band is gevuld met normale lucht
 
