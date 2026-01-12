@@ -57,3 +57,9 @@
 - Suggestie fietsstrook: auto’s mogen er volledig op rijden en iemand uit laten stappen, stilstaan en parkeren
 - Fietsstrook: auto's mogen er alleen op rijden als het nodig is (bijv. voorsorteren of passeren). Auto's mogen niet parkeren of stilstaan op een fietsstrook.
 - Voorsorteren bij een fietsstrook met doorgetrokken streep: Zoveel mogelijk tegen de streep van een fietssuggestie strook met een doorgetrokken streep (je mag niet in dat geval op de fietsstrook zelf staan). Auto's mogen niet parkeren of stilstaan op een fietsstrook.
+
+
+### Fietsstraat 
+
+- Je mag max 30km/h rijden
+- Je mag fietsers niet inhalen
