@@ -40,13 +40,9 @@
 
 ## Reflector
 
-- Welke voertuigen kun je herkennen aan deze reflector? Antwoord = Motorvoertuigen met een beperkte snelheid.
+- Welke voertuigen kun je herkennen aan deze reflector? Antwoord = **Motorvoertuigen met een beperkte snelheid.**
 
 ![b](./images/61.png)
-
-## Weeromstandigheden / File
-
-- Als je aan de afbeelding ziet dat je te maken hebt met heel slechte weer/file dan kies niet ervoor om met de max snelheid te rijden.
 
 # Volgafstand
 
@@ -66,3 +62,4 @@
 
 - Welke volgafstand met een goede weer moet je minimaal aanhouden bij een snelheid van 120km/u? 2 sec
 - Kun je file voorkomen door kort achter elkaar te rijden? Nee
+- Als je aan de afbeelding ziet dat je te maken hebt met heel slechte weer/file dan kies niet ervoor om met de max snelheid te rijden.

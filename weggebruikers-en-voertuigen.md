@@ -43,7 +43,7 @@
 
 - Scooter
 - Blauwe kenteken
-- Mag niet harder dan 45 km/u
+- Mag niet harder dan 25 km/u
 
 ## Speedpedelec
 
