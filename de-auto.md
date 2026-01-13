@@ -51,6 +51,16 @@
 - Witte kentekenplaatverlichting
 - Dagrijverlichting
 
+## Alarmlichten
+
+- Als je auto pech heeft en je in de vluchtstrook staat
+- Bestuurders waarschuwen voor een file
+
+### Rode driehoek
+
+- Rode driehoek is niet verplicht
+- Als je hem wil plaatsen dan plaats je hem op afstand van 30m
+
 # Veiligheid in de auto
 
 ## Gordels
@@ -179,6 +189,15 @@
 - Spoorvorming is schade aan het wegdek
 - Op welke rijstrook is het risico op spoorvorming het grootst? Antwoord = op het meeste rechtse rijstrook
 
+# Richting Aangeven
+
+## Afstanden
+
+- 300m op uitvoegen bij een autosnelweg (en richting uitzetten als de blokmarkering voorbij is)
+- 200m afslaan op een autoweg
+- 100m afslaan op 50km/u weg binnen de bebouwde kom
+- 50m afslaan binnen woonerf
+
 # Voorbeeld vragen
 
 - Je rijdt de tunnel in, mag je in de tunnel met dimlicht rijden? Antwoord = Ja
@@ -189,3 +208,6 @@
 - Je parkeert bij je eindbestemming en laat je stadslichten branden, mag dat? Antwoord = Ja
 - Wat doe je als een tegenligger je verblindt met zijn lict? Antwoord = Korte signalen geven met je grootlicht
 - Mag je met uitgeschakelde airbags rijden? Antwoord = Ja
+- Je rijdt in het donker een auto tegemoet die geen geen lichten voert. Mag je de tegenligger waarschuwen met lichtsignalen? Ja
+- De uitlaat staat los van de auto voor je, mag je claxonneren? Ja
+- De auto voor je staat nog stil terwijl het verkeerslicht op groen staat. Mag je nu claxonneren? Nee (geen gevaarlijke situatie)

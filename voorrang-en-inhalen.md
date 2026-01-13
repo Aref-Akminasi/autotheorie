@@ -2,10 +2,96 @@
 
 # Voorrang
 
-1. invoegen en uitvoegen: je wilt invoegen op de autosnelweg. De vrachtauto wilt uitvoegen. Moet je de vrachtauto voor laten gaan? Antwoord = Ja
+## Voorrang verlenen
+
+- invoegen en uitvoegen: je wilt invoegen op de autosnelweg. De vrachtauto wilt uitvoegen. Moet je de vrachtauto voor laten gaan? Antwoord = Ja
+- Voetganger als je achterkant of voorkant ziet
+- Bij een uitrit geef je alle weggebruikers voorrang
+- Bij een 'eind woonerf' bord geef je voetgangers voorrang
+- Bij het verlaten van de rotonde geef je alle weggebruikers voorrang
+- Kwetsbare voetgangers (blind, krukken, rollator) verleen je altijd voorrang
+- Bestuurders van rechts (ook bij een Y mergen)
+- Recht door verkeer gaat voor afslaand verkeer
+- Korte bocht gaat voor lange bocht
+- Onverhade weg moet je alleen bestuurders (en niet aan voetgangers) op de kruisende weg voorrang geven
+- Als een bus binnen de bebouwde kom weg wil rijden van een bushalte
+- Voetgangers de uitstappen bij een tram zonder stoep
+
+### Uitvaartstoet
+
+- Herken je aan 1 of 2 zwarte vlaggen in een vorm van een driehoek
+- De eerste auto volgt de normale voorrangs regels
+- Is de eerste auto jouw gebaseerd op een gelijkwaardige kruispunt? Dan dien je de hele uitvaartstoet voor te laten gaan
+- Is de eerste auto jouw gebaseerd en heb jij voorrang? Dan moeten de rest van de auto's wachten en jouw voorrang verlenen
+- Voetgangers krijgen geen voorrang bij zebrapad, ook niet door de eerste auto van de stoet
+- Een bus bij een bushalte heeft geen voorrang bij rouwstoet als hij wil wegrijden, ook niet door de eerste auto van de stoet
+- Rouwstoet mogen niet door rood rijden
+
+### Militaire colone
+
+- Eerste auto heeft een blauwe vlag
+- Het laatste auto heeft een groene vlag
+- Hetzelfde regels als uitvaartstoet, alleen als de eerste auto door groen stoplicht heeft gereden, dan mag de rest van de colone door rood rijden
+
+### Tram
+
+- Tram krijgt op een gelijkwaardigekruispunt altijd voorrang
+- Tram stopt voor haaitanden en zebrapad
+
+### Voorrangsvoertuigen
+
+- Dit zijn voorrangsvoertuigen als zij hun zwaailicht en sierence aan hebben: politie, ambulance, brandweer en Rijkswaterstaat
+- Alle weggebruikers verleren voorrang
+
+### Als je niet kan doorrijden
+
+- Als je rechtdoor wil en een tegenliger die naar links moet. dan heb je voorrang, maar als je niet kan rijden door file dan moet je ervoor kiezen om voorrang te geven aan de tegenligger.
+
+## Bijzondere Manoeuvres (Laat dan alle weggebruikers voor)
+
+- wegrijden
+- parkeren
+- achteruit rijden
+- keren
+- in en uit stappen
+- rijstrook wisselen
+- invoegen en uitvoegen
+- inrit oprijden en uitrit uitrijden
 
 # Inhalen
 
 ## Met een aanhangwagen
 
 - Bij een auto met aanhangwagen combi langer dan 7 meter. Als de rijbaan 3 of meer rijstroken heeft, dan mag alleen gebruik maken van de twee rechtse rijstroken om op te rijden en in te halen.
+
+## Verboden in te halen bij
+
+- Van rechts inhalen mag niet (ook als de andere auto paar rijstroken verder zit, en niet meteen naast je)
+- Verkeersbord 'verbonden voor motorvoertuigen elkaar onderling in te halen'
+- Doorgetrokken streep op het wegdek (uitzondering spitsstrook)
+- Vlak voor een bocht
+- Vlak voor een verkeersdrempel
+- Vlak voor een kruispunt of een T kruispunt
+- Voor of op een zebrapad
+- Op een verdrijvingsvlak of een puntvlak
+- Als je zelf wordt ingehaald
+- Als een tegenligger aan het inhalen is
+
+## Rechts inhalen (FRUIT)
+
+- File
+- Fietser mag je van rechts inhalen
+- Rotonde
+- Uitvoegstrook
+- Invoegstrook
+- Tram
+- Als een auto naar links wil afslaan en er ruimte rechts is
+
+# Voorbeeld vragen
+
+- Waarvan is de beslissing om in te halen afhankelijk? Het onderlinge snelheidsverschil en de ruimte tussen de voertuigen
+- Je ziet een ambulance met optische en geluidssignalen naderen. Mag je uitwijken naar de fietsstrook om de ambulance te laten passeren? Kijk naar de afbeelding als het niet anders kan dan wel, maar doe niet zomaar onnodig uitwijken.
+- Mag je over een verdrijvingsvlak rijden als de ambulance er langs moet? Nee
+- Mag je uitwijken naar de busstrook om de politie met zwaailichten en sirenes voor te laten gaan? Nee
+- Achter je nadert een ambulance met optische en geluidssignalen. Mag je door rood licht rijden om ruimte te maken? Nee
+- Een auto wil de parkeerplaats bij een supermarkt verlaten en jij wilt de parkeerplaats oprijden. Wat is de veiligste optie? De auto voor laten gaan (omdat de in/uit rit small is)

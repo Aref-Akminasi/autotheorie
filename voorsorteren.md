@@ -22,3 +22,11 @@
 ## Wachten op tegenliggers
 
 - Je moet wachten op tegenliggers, wat is de meest veilige stand van de voorwielen? Antwoord = Recht vooruit in de rijrichting (niet naar links of naar rechts)
+
+## Motor in file
+
+- Motors bij file door het midden passeren
+- Je moet ruimte maken voor een motor door naar rechts of links uit te wijken afhankelijk van je rijstrook op de weg
+- Moet je er rekening mee houden dat een motorrijder achteraan aansluit bij een file? Nee
+- Voor wie is de gedragscode van motorrijders in de file geschreven? Motorrijders en automobilisten
+- Waardoor lopen motorrijders extra risico in een file? Door het verschil in sneleid en beperkte zichtbaarheid
