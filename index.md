@@ -10,7 +10,7 @@
 
 - [De Weg](./de-weg.md)
 
-- [Stilstaan, Parkeren en keren](./stilstaan-parkeren.md)
+- [Stilstaan & Parkeren](./stilstaan-parkeren.md)
 
 - [Voorsorteren](./voorsorteren.md)
 

@@ -25,14 +25,6 @@
 - Verdrijvingsvlakken of puntvlakken
 
 #### Voorbeelden
-
-- Bij een bushalte mag je stilstaan om iemand uit te laten stappen (als er geen LIJN BUS op de weg staat)
-- Bij een bushalte mag je niet stilstaan om te laden en lossen
-- Binnen een woonerf mag je laden en lossen waar je wil, hoef niet speciaal in een parkeervak
-- Je mag niet stilstaan in een vluchthaven om het kaart te lezen, daar mag je alleen staan in geval van nood
-
-## Parkeren
-
 - Bij parkeren geldt:
     - De sleutel uit contact en de auto verlaten
     - Langdurig in de auto blijven zitten
@@ -59,14 +51,12 @@
 
 - Je mag je parkeerschijf naar boven afronden op hele of half uur
 
-# Keren
-
-- Mag niet op snelweg
-- Mag niet op autoweg
-- Mag wel buiten de bebouwde kom op een 80 km/u weg
-
 # Voorbeeld vragen
 
+- Bij een bushalte mag je stilstaan om iemand uit te laten stappen (als er geen LIJN BUS op de weg staat)
+- Bij een bushalte mag je niet stilstaan om te laden en lossen
+- Binnen een woonerf mag je laden en lossen waar je wil, hoef niet speciaal in een parkeervak
+- Je mag niet stilstaan in een vluchthaven om het kaart te lezen, daar mag je alleen staan in geval van nood
 - Binnen een woonerf als je parkeervakken hebt dan mag je niet daarbuiten parkeren.
 - Je mag buiten de bebouwde kom in de berm en op de rijbaan parkeren als het geen voorrangsweg is.
 - Als je weet dat je op de plek zeker niet mag parkeren. En in de vraagstelling staat: mag je parkeren om een bericht op je telefoon te beantwoorden? Kies dan voor Nee omdat de vraagstelling het woordje 'parkeren' bevat.

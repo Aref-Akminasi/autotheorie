@@ -49,14 +49,20 @@
 
 ## Bijzondere Manoeuvres (Laat dan alle weggebruikers voor)
 
-- wegrijden
+- wegrijden vanuit stilte
 - parkeren
 - achteruit rijden
 - keren
-- in en uit stappen
 - rijstrook wisselen
+- in en uit stappen
 - invoegen en uitvoegen
 - inrit oprijden en uitrit uitrijden
+
+### Keren
+
+- Mag niet op snelweg
+- Mag niet op autoweg
+- Mag wel buiten de bebouwde kom op een 80 km/u weg
 
 # Inhalen
 
@@ -67,7 +73,7 @@
 ## Verboden in te halen bij
 
 - Van rechts inhalen mag niet (ook als de andere auto paar rijstroken verder zit, en niet meteen naast je)
-- Verkeersbord 'verbonden voor motorvoertuigen elkaar onderling in te halen'
+- Verkeersbord 'verboden voor motorvoertuigen elkaar onderling in te halen'
 - Doorgetrokken streep op het wegdek (uitzondering spitsstrook)
 - Vlak voor een bocht
 - Vlak voor een verkeersdrempel
