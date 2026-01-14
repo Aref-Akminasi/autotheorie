@@ -49,14 +49,15 @@
 
 ## Bijzondere Manoeuvres (Laat dan alle weggebruikers voor)
 
-- wegrijden vanuit stilte
-- parkeren
-- achteruit rijden
-- keren
-- rijstrook wisselen
-- in en uit stappen
-- invoegen en uitvoegen
-- inrit oprijden en uitrit uitrijden
+- Laat dan alle weggebruikers voor bij:
+  - wegrijden vanuit stilte
+  - parkeren
+  - achteruit rijden
+  - keren
+  - rijstrook wisselen
+  - in en uit stappen
+  - invoegen en uitvoegen
+  - inrit oprijden en uitrit uitrijden
 
 ### Keren
 
@@ -68,7 +69,7 @@
 
 ## Met een aanhangwagen
 
-- Bij een auto met aanhangwagen combi langer dan 7 meter. Als de rijbaan 3 of meer rijstroken heeft, dan mag alleen gebruik maken van de twee rechtse rijstroken om op te rijden en in te halen.
+- Bij een auto met aanhangwagen combi langer dan 7 meter. Als de rijbaan 3 of meer rijstroken heeft, dan mag alleen gebruik maken van de twee rechtse rijstroken om op te rijden en in te halen. **(Als de combi <7m dan geldt deze regel niet)**
 
 ## Verboden in te halen bij
 

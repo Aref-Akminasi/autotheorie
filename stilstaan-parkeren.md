@@ -8,11 +8,11 @@
 - Je mag stilstaan als je niet voorbij het bord bent
 - Onder het bord heb je soms cijfers die wijzen naar de dagen van de maand
 
-### Waar mag je niet stilstaan? 
+### Waar mag je niet stilstaan?
 
 - 'Stilstaan verobs' bord
 - Langs een gele doorgetrokken streep
-- Op en naast de fietsstrook 
+- Op en naast de fietsstrook
 - op en naast lijn bus busstrook
 - Kruispunten
 - voor/op uitrit
@@ -20,14 +20,16 @@
 - binnen 5m van zebrapa
 - in een tunnel
 - onder een viaduct
-- Op autowegen 
+- Op autowegen
 - Op snelwegen
 - Verdrijvingsvlakken of puntvlakken
 
-#### Voorbeelden
+## Parkeren
+
 - Bij parkeren geldt:
-    - De sleutel uit contact en de auto verlaten
-    - Langdurig in de auto blijven zitten
+
+  - De sleutel uit contact en de auto verlaten
+  - Langdurig in de auto blijven zitten
 
 - Het 'parkeer verbod' bord geldt alleen op de kant van de weg waar hij is geplaatst.
 - Je mag parkeren als je niet voorbij het bord bent
@@ -37,6 +39,7 @@
 
 - Bij een 'niet parkeren' bord
 - Buiten de bebouwde kom op een voorrangsweg
+- Binnen 5m van zebrapa
 - Binnen 5m van een kruispunt
 - Binnen 12m van bushalte
 - Naast een andere voertuig (dubbel parkeren)

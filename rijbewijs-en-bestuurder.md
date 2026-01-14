@@ -20,7 +20,7 @@
 - Je mag met rijbewijs B personenauto, snorfiets, bromfiets en brommobiel besturen
 - Vanaf 16 jaar mag je je theorieexamen afleggen.
 - Vanaf 17 jaar mag je je praktijkexamen afleggen.
-- Als je 17 jaar bent dan moet je tot je 18e alleen met iemand rijden naast je die ouder is dan 27 jaar en langer dan 5 jaar rijbewijs B heeft.
+- Als je 17 jaar bent dan moet je tot je 18e alleen met iemand rijden naast je die minimaal 27 jaar is en langer dan 5 jaar rijbewijs B heeft.
 - Als je hebt afgereden in een automaat auto dan mag je niet met een handgeschakelde auto rijden.
 
 ## Verplichte documenten Auto

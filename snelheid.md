@@ -33,6 +33,7 @@
 ## Trekkers
 
 - Max 40km/h
+- Mag binnen en buiten de bebouwde kom wel rijden
 
 ## Snorfietsen
 

@@ -53,10 +53,10 @@
 
 ## Alarmlichten
 
-- Als je auto pech heeft en je in de vluchtstrook staat
-- Bestuurders waarschuwen voor een file
+- Gebruik voor: als je auto pech heeft en je in de vluchtstrook staat
+- Gebruik voor: bestuurders waarschuwen voor een file
 
-### Rode driehoek
+## Rode driehoek
 
 - Rode driehoek is niet verplicht
 - Als je hem wil plaatsen dan plaats je hem op afstand van 30m
@@ -149,7 +149,7 @@
 
 ## Thuiskomer
 
-- Een band waar je nooit meer dan 80km per uur mag rijden
+- Een band waar je nooit meer dan 80km/u mag rijden
 - Bedoeld is om tijdelk mee naar huis of garage te rijden
 
 ## Bandenspanning

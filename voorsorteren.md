@@ -12,7 +12,7 @@
 
 - Zoveel mogelijk rechts
 - Zoveel mogelijk rechts op de fietssuggestiestrook met een onderbroken streep, je mag zelfs erop rijden de hele tijd
-- Voorsorteren bij een fietsstrook met een onderbroken streep: je mag wel erop rijden als je wil voorsortren.
+- Voorsorteren bij een fietsstrook met een onderbroken streep: je mag wel erop voorsortren.
 - Zoveel mogelijk tegen de streep van een fietsstrook met een doorgetrokken streep (je mag niet in dat geval op de fietsstrook zelf staan)
 
 ## Rotonde
@@ -29,4 +29,4 @@
 - Je moet ruimte maken voor een motor door naar rechts of links uit te wijken afhankelijk van je rijstrook op de weg
 - Moet je er rekening mee houden dat een motorrijder achteraan aansluit bij een file? Nee
 - Voor wie is de gedragscode van motorrijders in de file geschreven? Motorrijders en automobilisten
-- Waardoor lopen motorrijders extra risico in een file? Door het verschil in sneleid en beperkte zichtbaarheid
+- Waardoor lopen motorrijders extra risico in een file? Door het verschil in snelheid en beperkte zichtbaarheid
