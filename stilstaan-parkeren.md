@@ -10,14 +10,14 @@
 
 ### Waar mag je niet stilstaan?
 
-- 'Stilstaan verobs' bord
+- 'Stilstaan verobds' bord
 - Langs een gele doorgetrokken streep
 - Op en naast de fietsstrook
 - op en naast lijn bus busstrook
 - Kruispunten
 - voor/op uitrit
 - op de stoep
-- binnen 5m van zebrapa
+- binnen 5m van zebrapad
 - in een tunnel
 - onder een viaduct
 - Op autowegen
@@ -39,7 +39,7 @@
 
 - Bij een 'niet parkeren' bord
 - Buiten de bebouwde kom op een voorrangsweg
-- Binnen 5m van zebrapa
+- Binnen 5m van zebrapad
 - Binnen 5m van een kruispunt
 - Binnen 12m van bushalte
 - Naast een andere voertuig (dubbel parkeren)
