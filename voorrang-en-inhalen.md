@@ -42,6 +42,7 @@
 
 - Dit zijn voorrangsvoertuigen als zij hun zwaailicht en sierence aan hebben: politie, ambulance, brandweer en Rijkswaterstaat
 - Alle weggebruikers verleren voorrang
+- De douane hebben zwaalichten die geel zijn en niet blauw en krijgen geen voorrang wanneer zij hun zwaailichten voeren. Enkel blauwe zwaailichten moet je voor laten gaan.
 
 ### Als je niet kan doorrijden
 

@@ -27,13 +27,13 @@
 ## Parkeren
 
 - Bij parkeren geldt:
-
   - De sleutel uit contact en de auto verlaten
   - Langdurig in de auto blijven zitten
 
 - Het 'parkeer verbod' bord geldt alleen op de kant van de weg waar hij is geplaatst.
 - Je mag parkeren als je niet voorbij het bord bent
 - Onder het bord heb je soms cijfers die wijzen naar de dagen van de maand
+- Als je ziet een bord verboden parkeren zone, je mag wel in de parkeervakken parkeren
 
 ### Waar mag je niet parkeren
 
