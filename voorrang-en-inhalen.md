@@ -32,6 +32,7 @@
 - Eerste auto heeft een blauwe vlag
 - Het laatste auto heeft een groene vlag
 - Hetzelfde regels als uitvaartstoet, alleen als de eerste auto door groen stoplicht heeft gereden, dan mag de rest van de colone door rood rijden
+- Bij het invoegen bij de autosnelweg mag je de militaire colone doorsnijden en ertussen komen.
 
 ### Tram
 
@@ -43,6 +44,7 @@
 - Dit zijn voorrangsvoertuigen als zij hun zwaailicht en sierence aan hebben: politie, ambulance, brandweer en Rijkswaterstaat
 - Alle weggebruikers verleren voorrang
 - De douane hebben zwaalichten die geel zijn en niet blauw en krijgen geen voorrang wanneer zij hun zwaailichten voeren. Enkel blauwe zwaailichten moet je voor laten gaan.
+- Dierenambulance die gele knipperlichten is geen voorrangsvoertuig
 
 ### Als je niet kan doorrijden
 
@@ -65,6 +67,7 @@
 - Mag niet op snelweg
 - Mag niet op autoweg
 - Mag wel buiten de bebouwde kom op een 80 km/u weg
+- Bij keren moet je je knipperlicht aanzetten
 
 # Inhalen
 
@@ -94,6 +97,7 @@
 - Invoegstrook
 - Tram
 - Als een auto naar links wil afslaan en er ruimte rechts is
+- Mag ook voor de rotonde
 
 # Voorbeeld vragen
 

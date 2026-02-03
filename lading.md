@@ -21,7 +21,9 @@
 
 - Lading mag niet aan de voorkant van de aanhangwagen uitsteken
 - Steekt de lading van achteren meer dan 1m of van de zijkant meer dan 10cm dan moet je een rode strepen markeeringsbord op de lading plaatsen.
+- De rode strepen markeeringsbord op de lading plaatsen mag niet de kenteken bedekken
 - Je mag je lading altijd markeren met het bord, het is pas verplicht na 1m
+- Mag een aanhangwagen zwaarder zijn dan het voertuig zelf? Ja
 
 ### Kenteken aanhangwagen
 
@@ -51,3 +53,4 @@
 - Bij welke markering kun je zien dat je een vrachtauto met aanhangwagen inhaalt? Markering zonder rode strepen (vrachtauto zonder aanhangwagen heeft markering met rode strepen en met aanhangwagen zonder rode strepen)
 - Kan de lading invloed hebben op de verlichting van de auto? Ja
 - Mogen er tijdens het rijden passagiers in de caravan plaats nemen? Nee
+- Hoe ver mag een fiets op een fietsendrager aan de zijkant van de auto uitsteken? Maximaal 20 cm

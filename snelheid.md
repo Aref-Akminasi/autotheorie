@@ -7,6 +7,7 @@
 - Woonerf = max 15km/h
 - Binnen de bebouwde kom = max 50km/h
 - Buiten de bebouwde kom (met witte strepen in het midden of zonder strepen)= max 80km/h min 40km/h
+- Snelheid van N-weg is 80 km/u
 - Autoweg (groene streep of bord) = max 100km/h min 50km/h
 - Autosnelweg = 6:00 tot 19:00 max 100km/h 19:00 tot 6:00 max 130km/h min 60km/h
 - Als je rijdt op een weg met pianoo tekens, en dat fietsers en voetgangers mengen = max 30km/h
@@ -58,6 +59,10 @@
 ## Volgafstand in meters
 
 - Formule is: snelheid / 2 + 10% = antwoord in meters
+
+## Stopafstand
+
+![stopafstand](./images/64.png)
 
 # Voorbeeld vragen
 

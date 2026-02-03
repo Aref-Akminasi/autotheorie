@@ -36,6 +36,7 @@
 ## Dagrijverlichting (LED strips)
 
 - Je mag je dagrijverlichting niet voeren in plaats van dimlicht
+- Waar dient dagrijverlichting voor? Om beter zichtbaar te zijn voor andere weggebruikers overdag
 
 ## Symbolen van lichten
 
@@ -171,10 +172,11 @@
 ### Controleren van de bandspanning
 
 - De bandspanning moet je controleren voor het rijden en niet daarna
+- Hoe vaak moet je de bandenspanning controleren? 1x per maand
 
 ## Ventieldop
 
-- Het doel van de ventieldop is om de spanning binnen het wiel te behouden
+- Het doel van de ventieldop is om de spanning binnen het wiel te behouden / De ventieldop zorgt dat er geen vuil in het ventiel komt.
 - Een groene ventieldop op de band betekent dat de band is gevuld met stikstof (banden die gevuld zijn met stikstof houden langer de lucht vast dan een normale band)
 - Een zwarte ventieldop op de band betekent dat de band is gevuld met normale lucht
 

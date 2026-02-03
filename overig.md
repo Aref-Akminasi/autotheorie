@@ -14,3 +14,4 @@
 - Je kan niet direct invoegen in de file op de snelweg. Wat doe je? Langzaam door blijven rijden tot je kan invoegen
 - Waar is de kans op gladheid door ijsvorming het grootst? Bij viaducten
 - Waar is het gladder bij nat weer Klinkers of Asfalt? Klinkers
+- Bij een stoplicht die naar groen gaat, kan je verwachten dat de bestuurder achteruit gaat rijden? Nee

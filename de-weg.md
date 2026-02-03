@@ -7,6 +7,7 @@
 - De weg bestaat uit 1 of meerdere rijbanen (een vluchtstrook is geen onderdeel van de rijbaan)
 - Een rijbaan bestaat uit rijstroken
 - Aan de zijkant van de weg heb je vluchtstroken
+- Een brom- fietspad is een onderdeel van de weg
 
 ![De Weg](./images/52.png)
 
