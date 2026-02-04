@@ -25,5 +25,3 @@
 - [Lading](./lading.md)
 
 - [Milieu](./milieu.md)
-
-- [Overig](./overig.md)

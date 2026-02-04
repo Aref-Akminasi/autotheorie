@@ -34,22 +34,23 @@
 - Je mag parkeren als je niet voorbij het bord bent
 - Onder het bord heb je soms cijfers die wijzen naar de dagen van de maand
 - Als je ziet een bord verboden parkeren zone, je mag wel in de parkeervakken parkeren
+- Je mag buiten de bebouwde kom in de berm en op de rijbaan parkeren als het geen voorrangsweg is.
 
 ### Waar mag je niet parkeren
 
 - Bij een 'niet parkeren' bord
+- Langs een gele onderbroken streep
 - Buiten de bebouwde kom op een voorrangsweg (Op de weg mag niet, op de berm mag dat)
 - Binnen 5m van zebrapad
 - Binnen 5m van een kruispunt
 - Binnen 12m van bushalte
 - Naast een andere voertuig (dubbel parkeren)
-- Langs een gele onderbroken streep
 
 ## Parkeerschijf
 
 - blauwe streep = parkeerschijf zone
 - Je mag laden en lossen bij een parkeerschijf zone zonder parkeerschijf
-- Parkeerschijf zone ook als er geen blauwe streep is 
+- Parkeerschijf zone ook als er geen blauwe streep is
 
 ### Parkeerschijf instellen
 
@@ -62,9 +63,8 @@
 
 # Voorbeeld vragen
 
-- Bij een bushalte mag je stilstaan om iemand uit te laten stappen (als er geen LIJN BUS op de weg staat)
+- Bij een bushalte mag je stilstaan om iemand uit te laten stappen (als er geen busstrook is)
 - Bij een bushalte mag je niet stilstaan om te laden en lossen
-- Binnen een woonerf mag je laden en lossen waar je wil, hoef niet speciaal in een parkeervak
 - Je mag niet stilstaan in een vluchthaven om het kaart te lezen, daar mag je alleen staan in geval van nood
 - Binnen een woonerf als je parkeervakken hebt dan mag je niet daarbuiten parkeren.
 - Je mag buiten de bebouwde kom in de berm en op de rijbaan parkeren als het geen voorrangsweg is.

@@ -91,11 +91,11 @@
 ## Rechts inhalen (FRUIT)
 
 - File
-- Fietser mag je van rechts inhalen
 - Rotonde
 - Uitvoegstrook
 - Invoegstrook
 - Tram
+- Fietser mag je van rechts inhalen
 - Als een auto naar links wil afslaan en er ruimte rechts is
 - Mag ook voor de rotonde
 

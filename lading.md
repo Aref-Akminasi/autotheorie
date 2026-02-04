@@ -33,7 +33,7 @@
 
 ### Kenteken Fietsdrager
 
-- Fietsdrager moet een kentekenplaat hebben
+- Fietsdrager moet een witte kentekenplaat hebben
 
 ### Vaststellen breekkabel
 
@@ -43,7 +43,7 @@
 
 - Afstand mag 5m max zijn met het touw
 - Je mag niet 2 voertuigen tegelijk slepen
-- Een voertuig moet minimaal 4 wielen hebben om een andervoertuig te mogen slepen
+- Een voertuig moet minimaal 4 wielen hebben om een andervoertuig te mogen slepen (bijv trekker mag een personenauto slepen)
 - Een voertuig met 2 wielen mag nooit een ander voertuig slepen (2 motors mogen elkaar niet slepen)
 - Een voertuig met 4 wielen mag een voertuig met 2 wielen niet slepen (motor met zijspan ook niet)
 - Bestuurder van de gesleepde voertuig moet een rijbewijs B hebben

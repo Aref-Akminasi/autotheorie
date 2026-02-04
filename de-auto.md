@@ -204,7 +204,7 @@
 
 - Je rijdt de tunnel in, mag je in de tunnel met dimlicht rijden? Antwoord = Ja
 - Je rijdt de tunnel in met groot licht, mag dat? Antwoord = Nee
-- Je tijdt de bebouwde kom in de nacht. Mag je hier je groot licht voeren? Antwoord = Ja
+- Je rijdt de bebouwde kom in de nacht. Mag je hier je groot licht voeren? Antwoord = Ja
 - Het is donker en erg mistig, mag je dan je groot licht voeren? Antwoord = Nee
 - Het begint te regenen. Mag je nu met je mistachterlicht rijden? Antwoord = Nee
 - Je parkeert bij je eindbestemming en laat je stadslichten branden, mag dat? Antwoord = Ja
