@@ -12,6 +12,7 @@
 - Persoon die loopt met een paard
 - Op de E-bike rijden
 - Gehandicap voertuig (Als hij op de rijbaan rijdt)
+- Als je een auto duwt
 
 ## Voetgangers voorbeelden
 

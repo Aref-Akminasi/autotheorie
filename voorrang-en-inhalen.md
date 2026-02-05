@@ -7,7 +7,7 @@
 - invoegen en uitvoegen: je wilt invoegen op de autosnelweg. De vrachtauto wilt uitvoegen. Moet je de vrachtauto voor laten gaan? Antwoord = Ja
 - Voetganger als je achterkant of voorkant ziet
 - Bij een uitrit geef je alle weggebruikers voorrang
-- Bij een 'eind woonerf' bord geef je voetgangers voorrang
+- Bij het verlaten van een woonerf (einde woonerf) moet je voorrang verlenen aan al het overige weggebruikers op de weg die je oprijdt (ook aan voetgangers)
 - Bij het verlaten van de rotonde geef je alle weggebruikers voorrang
 - Kwetsbare voetgangers (blind, krukken, rollator) verleen je altijd voorrang
 - Bestuurders van rechts (ook bij een Y mergen)
@@ -98,6 +98,7 @@
 - Fietser mag je van rechts inhalen
 - Als een auto naar links wil afslaan en er ruimte rechts is
 - Mag ook voor de rotonde
+- Als er blokmarkeringen zijn
 
 # Voorbeeld vragen
 
@@ -107,3 +108,6 @@
 - Mag je uitwijken naar de busstrook om de politie met zwaailichten en sirenes voor te laten gaan? Nee
 - Achter je nadert een ambulance met optische en geluidssignalen. Mag je door rood licht rijden om ruimte te maken? Nee
 - Een auto wil de parkeerplaats bij een supermarkt verlaten en jij wilt de parkeerplaats oprijden. Wat is de veiligste optie? De auto voor laten gaan (omdat de in/uit rit small is)
+- Een smalle weg met jij en een vrachtwagen als tegenligger, wat moet je doen? Jij wijkt uit voor de vrachtwagen
+- Voorbeeld van rechts heeft voorrang
+  ![Voorbeeld van rechts](./images/65.png)

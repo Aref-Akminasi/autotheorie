@@ -18,5 +18,6 @@
 - Wij laten de airco uit en draaien we het raampje open. Heeft dit invloed op je brandstofverbruik? Ja
 - Kan je door het aanhouden van de juiste volgafstand brandstof besparen? Ja
 - Wat betkent het energielabel op auto's? Hoeveel brandstof de auto verbruikt en hoeveel CO2 hij uitstoot vergeleken met andere auto's van dezelfde grootte
+- De spoorbomen gaan omlaag. Mag je de motor laten draaien? Nee
 
 ![milieu](./images/63.png)

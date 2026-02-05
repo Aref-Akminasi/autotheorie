@@ -7,6 +7,7 @@
 - Dimlicht mag je altijd voeren
 - Is verplicht in de avond, nacht, en overdag bij slechte zicht door het weer
 - Mag wel in de tunnel gevoerd worden
+- Moet je gebruik in het bos
 
 ## Grootlicht
 
@@ -32,6 +33,7 @@
 - Mag ook overdag gevoered worden
 - Voer je als je geparkeert staat of stil staat op een onverzichterlijke plek.
 - Voer je als je geparkeert bent op een voorrangsweg binnen de bebouwde kom.
+- Als je parkeert op een weg buiten de bebouwde kom in het donker dan moet je stadslicht aanzetten
 
 ## Dagrijverlichting (LED strips)
 
@@ -213,3 +215,4 @@
 - Je rijdt in het donker een auto tegemoet die geen geen lichten voert. Mag je de tegenligger waarschuwen met lichtsignalen? Ja
 - De uitlaat staat los van de auto voor je, mag je claxonneren? Ja
 - De auto voor je staat nog stil terwijl het verkeerslicht op groen staat. Mag je nu claxonneren? Nee (geen gevaarlijke situatie)
+- De zon staat laag aan de hemel. Moet je met verlichting rijden? Ja
