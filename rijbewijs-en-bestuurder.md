@@ -29,6 +29,7 @@
 - De eigenaar ontvangt een kentekenbewijs
 - De auto krijgt een voertuigidentificatienummer die op de kentekenbewijs staat
 - Een auto moet een kentekenplaat hebben
+- Kentekenbewijs en rijbewijs is verplicht om in auto te hebben
 
 - ![kenteken](./images/3.png)
 
@@ -74,7 +75,7 @@ Welke leeftijd had je toen je het rijbewijs haalde?
 
 - Heeft het medecijn een gele sticker dan is het afgeraden om te gaan rijden
 - Heeft het medecijn een rode sticker dan is het verboden om te gaan rijden
-- Je gebruikt slaap- en kalmeringsmiddelen. Kan je huisarts deze medicatie voorschrijven met minder invloed op je rijgedrag? Deze medicijnen hebben bijwerkingen waardoor je (tijdelijk) niet mag autorijden. 
+- Je gebruikt slaap- en kalmeringsmiddelen. Kan je huisarts deze medicatie voorschrijven met minder invloed op je rijgedrag? Deze medicijnen hebben bijwerkingen waardoor je (tijdelijk) niet mag autorijden.
 
 ## Straffen
 

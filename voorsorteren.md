@@ -26,7 +26,7 @@
 ## Motor in file
 
 - Motors bij file door het midden passeren
-- Je moet ruimte maken voor een motor door naar rechts of links uit te wijken afhankelijk van je rijstrook op de weg
 - Moet je er rekening mee houden dat een motorrijder achteraan aansluit bij een file? Nee
 - Voor wie is de gedragscode van motorrijders in de file geschreven? Motorrijders en automobilisten
 - Waardoor lopen motorrijders extra risico in een file? Door het verschil in snelheid en beperkte zichtbaarheid
+- Bij een file, motorrijders bij meer dan 2 rijstroken rijden motors zo links mogelijk in het midden
