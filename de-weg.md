@@ -57,7 +57,7 @@
 - Als het fiets icoontje heeft dan is hij een fietsstrook.
 - Suggestie fietsstrook: auto’s mogen er **volledig op rijden, iemand uit laten stappen, stilstaan en parkeren**
 - Fietsstrook met onderbroken streep: auto's mogen er alleen op rijden als het nodig is (bijv. voorsorteren of passeren). Auto's mogen niet parkeren of stilstaan op een fietsstrook.
-- Voorsorteren bij een fietsstrook met doorgetrokken streep: Zoveel mogelijk tegen de streep van een fietssuggestie strook met een doorgetrokken streep (je mag niet in dat geval op de fietsstrook zelf staan). Auto's mogen niet parkeren of stilstaan op een fietsstrook.
+- Voorsorteren bij een fietsstrook met doorgetrokken streep: Zoveel mogelijk tegen de streep van een fietssuggestie strook met een doorgetrokken streep. Auto's mogen niet parkeren of stilstaan op een fietsstrook.
 
 ### Fietsstraat
 

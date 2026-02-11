@@ -7,7 +7,7 @@
 - Dimlicht mag je altijd voeren
 - Is verplicht in de avond, nacht, en overdag bij slechte zicht door het weer
 - Mag wel in de tunnel gevoerd worden
-- Moet je gebruik in het bos
+- Moet je gebruiken in het bos
 
 ## Grootlicht
 
@@ -178,7 +178,8 @@
 
 ## Ventieldop
 
-- Het doel van de ventieldop is om de spanning binnen het wiel te behouden / De ventieldop zorgt dat er geen vuil in het ventiel komt.
+- Het doel van de ventiel is om de spanning binnen het wiel te behouden  
+- De ventieldop zorgt dat er geen vuil in het ventiel komt.
 - Een groene ventieldop op de band betekent dat de band is gevuld met stikstof (banden die gevuld zijn met stikstof houden langer de lucht vast dan een normale band)
 - Een zwarte ventieldop op de band betekent dat de band is gevuld met normale lucht
 
@@ -186,7 +187,7 @@
 
 - Wat moet je doen bij het rijden als je last krijgt van aquaplanning? Antwoord = Gas loslaten
 - Brdere banden hebben meer kans op aquaplanning
-- Waar is de kans op aquaplanning het grootst? Antwoord = op een wegdek met spoorvorming. (bij een viaduct is fout)
+- Waar is de kans op aquaplanning het grootst? Antwoord = op een wegdek met spoorvorming.
 
 # Spoorvorming
 

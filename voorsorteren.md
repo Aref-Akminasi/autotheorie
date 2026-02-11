@@ -2,10 +2,14 @@
 
 # Voorsorteren
 
+
+## Invoegen autosnelweg
+
+- Eerst snelheid maken en dan invoegen
+
 ## Links afslaan
 
 - Op een richtingswegen soorteer je zoveel mogelijk links
-- Op niet een richtingsweg, als er strepen zijn, tegen de strepen
 - Op niet een richtingsweg, zonder strepen tegen de as van de weg
 
 ## Rechtsafslaan
@@ -14,10 +18,12 @@
 - Zoveel mogelijk rechts op de fietssuggestiestrook met een onderbroken streep, je mag zelfs erop rijden de hele tijd
 - Voorsorteren bij een fietsstrook met een onderbroken streep: je mag wel erop voorsortren.
 - Zoveel mogelijk tegen de streep van een fietsstrook met een doorgetrokken streep (je mag niet in dat geval op de fietsstrook zelf staan)
+- Bij een fietsstrook met onderbroken streep als je fietsen hindert dan moet je naast de fietsstrook voorsorteren tegen de onderbroken streep
 
 ## Rotonde
 
 - Op de rotonde met 2 rijstroken moet je links blijven rijden als je de derde afslag moet hebben
+- Als je de 1e afslag gaat dan moet je voor het opdrijden van de rotonde je richting naar rechts aanzetten.
 
 ## Wachten op tegenliggers
 
