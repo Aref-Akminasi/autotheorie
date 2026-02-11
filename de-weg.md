@@ -18,6 +18,7 @@
 ## Lang strepen
 
 - Lange strepen midden op de rijbaan geven je een **waarschuwing van verandering van de wegsituatie**
+- Je mag ze overschijden om in te halen
 
 ### Hectometerpaaltjes
 

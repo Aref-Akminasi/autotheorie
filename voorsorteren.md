@@ -5,14 +5,14 @@
 ## Links afslaan
 
 - Op een richtingswegen soorteer je zoveel mogelijk links
-- Op niet een richtingsweg, als er strepen zijn, tegen de strepen
 - Op niet een richtingsweg, zonder strepen tegen de as van de weg
+- Op een weg met berm in het midden, waar geen tegenliggers komen op je deel, zoveel mogelijk links
 
 ## Rechtsafslaan
 
 - Zoveel mogelijk rechts
 - Zoveel mogelijk rechts op de fietssuggestiestrook met een onderbroken streep, je mag zelfs erop rijden de hele tijd
-- Voorsorteren bij een fietsstrook met een onderbroken streep: je mag wel erop voorsortren.
+- Voorsorteren bij een fietsstrook met een onderbroken streep: je mag wel erop voorsortren. Als je fietsers handert dan moet je tegen de strepen.
 - Zoveel mogelijk tegen de streep van een fietsstrook met een doorgetrokken streep (je mag niet in dat geval op de fietsstrook zelf staan)
 
 ## Rotonde
@@ -30,3 +30,10 @@
 - Voor wie is de gedragscode van motorrijders in de file geschreven? Motorrijders en automobilisten
 - Waardoor lopen motorrijders extra risico in een file? Door het verschil in snelheid en beperkte zichtbaarheid
 - Bij een file, motorrijders bij meer dan 2 rijstroken rijden motors zo links mogelijk in het midden
+
+## Richting aangeven afstanden
+
+- 300m op uitvoegen bij een autosnelweg (en richting uitzetten als de blokmarkering voorbij is)
+- 200m afslaan op een autoweg
+- 100m afslaan op 50km/u weg binnen de bebouwde kom
+- 50m afslaan binnen woonerf

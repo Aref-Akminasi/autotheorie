@@ -2,7 +2,7 @@
 
 # Milieu
 
-- Laat nooit de motor draaien als je langer stil staat (als je langer dan 1 min stil moet staan)
+- Laat nooit de motor draaien als je langer stil staat dan 1 minuut.
 - In Milieuzone mogen diesel auto's met emissieklasse 3 of lager niet in (auto's die gebruiken andere soort brandstoffen mogen hier gewoon inrijden)
 
 # Voorbeeld Vragen
@@ -17,7 +17,7 @@
 - Het is warm in de auto, dus je besluit de airco aan te zetten. Heeft dit invloed op je brandstofverbruik? Ja
 - Wij laten de airco uit en draaien we het raampje open. Heeft dit invloed op je brandstofverbruik? Ja
 - Kan je door het aanhouden van de juiste volgafstand brandstof besparen? Ja
-- Wat betkent het energielabel op auto's? Hoeveel brandstof de auto verbruikt en hoeveel CO2 hij uitstoot vergeleken met andere auto's van dezelfde grootte
+- Wat betekent het energielabel op auto's? Hoeveel brandstof de auto verbruikt en hoeveel CO2 hij uitstoot vergeleken met andere auto's van dezelfde grootte
 - De spoorbomen gaan omlaag. Mag je de motor laten draaien? Nee
 
 ![milieu](./images/63.png)

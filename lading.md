@@ -41,6 +41,7 @@
 
 # Slepen
 
+- Touw mag minimaal 2m zijn
 - Afstand mag 5m max zijn met het touw
 - Je mag niet 2 voertuigen tegelijk slepen
 - Een voertuig moet minimaal 4 wielen hebben om een andervoertuig te mogen slepen (bijv trekker mag een personenauto slepen)
@@ -50,7 +51,7 @@
 
 # Voorbeeldvragen
 
-- Bij welke markering kun je zien dat je een vrachtauto met aanhangwagen inhaalt? Markering zonder rode strepen (vrachtauto zonder aanhangwagen heeft markering met rode strepen en met aanhangwagen zonder rode strepen)
+- Bij welke markering kun je zien dat je een vrachtauto met aanhangwagen inhaalt? Markering zonder rode strepen
 - Kan de lading invloed hebben op de verlichting van de auto? Ja
 - Mogen er tijdens het rijden passagiers in de caravan plaats nemen? Nee
 - Hoe ver mag een fiets op een fietsendrager aan de zijkant van de auto uitsteken? Maximaal 20 cm

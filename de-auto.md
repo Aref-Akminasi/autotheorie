@@ -37,7 +37,8 @@
 
 ## Dagrijverlichting (LED strips)
 
-- Je mag je dagrijverlichting niet voeren in plaats van dimlicht
+- Je mag je dagrijverlichting niet voeren in plaats van dimlicht.
+- Je mag het niet alleen voeren in de tunnel.
 - Waar dient dagrijverlichting voor? Om beter zichtbaar te zijn voor andere weggebruikers overdag
 
 ## Symbolen van lichten
@@ -192,15 +193,6 @@
 
 - Spoorvorming is schade aan het wegdek
 - Op welke rijstrook is het risico op spoorvorming het grootst? Antwoord = op het meeste rechtse rijstrook
-
-# Richting Aangeven
-
-## Afstanden
-
-- 300m op uitvoegen bij een autosnelweg (en richting uitzetten als de blokmarkering voorbij is)
-- 200m afslaan op een autoweg
-- 100m afslaan op 50km/u weg binnen de bebouwde kom
-- 50m afslaan binnen woonerf
 
 # Voorbeeld vragen
 

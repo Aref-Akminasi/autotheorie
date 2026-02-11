@@ -62,6 +62,7 @@ Welke leeftijd had je toen je het rijbewijs haalde?
 
 ## Pauze nemen
 
+- De gemiddelde reactietijd van een bestuurder is 1 sec
 - Na 2 uur rijden is aanbevolen om een pauze van 15 minuten te nemen
 
 ## Alcohol gebruik
