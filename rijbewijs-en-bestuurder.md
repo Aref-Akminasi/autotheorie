@@ -80,8 +80,8 @@ Welke leeftijd had je toen je het rijbewijs haalde?
 
 ## Straffen
 
-- Bij 30km/u sneller dan de maximumsnelheid binnen de bebouwde kom kan je rijbewijs worden ingevorderd.
-- Bij 50km/u sneller dan de maximumsnelheid buiten de bebouwde kom kan je rijbewijs worden ingevorderd.
+- Bij 30km/u sneller dan de maximumsnelheid **binnen de bebouwde kom** kan je rijbewijs worden ingevorderd.
+- Bij 50km/u sneller dan de maximumsnelheid **buiten de bebouwde kom** kan je rijbewijs worden ingevorderd.
 - De eigenaar en de bestuurder zijn strafbaar als op de weg een wedstrijd wordt gehouden.
 - Je telefoon in je hand hebben tijden het rijden is verboden.
 - Rijverbod (max 24 uur): je mag niks besturen ook geen fiets.

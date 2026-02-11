@@ -6,9 +6,9 @@
 
 - Niet verplicht maar wel handig:
   - Brandblusser
-  - Wondjesband
+  - EHBO Kit
   - Gevarendriehoek
-  - Gele veiligheidsfestje
+  - Gele vest
   - Veiligheid raamhammer (bevat ook een mesje)
 
 ## Ongelukken
@@ -34,6 +34,7 @@
 - Zet je gevaarendriehoek op afstand van 30 meter
 - Blijf niet in de auto zitten, maar ga achter de vangrails (in het midden of rechts) kies wat dichterbij is en oversteek de snelweg niet
 - Als je je auto in de berm kan plaatsen doe dat dan, en zet je auto niet op de vluchtstrook.
+- Met pech in tunnel, zet je waarschuwingslichten aan en op 50m van de auto wachten
 
 ## In het water
 

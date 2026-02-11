@@ -26,7 +26,7 @@
 ## Motovoertuigen
 
 - Personenauto
-- Motor
+- Motor (Motorfiets)
 - Vrachtwagen
 - Trekker
 

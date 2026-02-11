@@ -15,7 +15,7 @@
 - Korte bocht gaat voor lange bocht
 - Onverhade weg moet je alleen bestuurders (en niet aan voetgangers) op de kruisende weg voorrang geven
 - Als een bus binnen de bebouwde kom weg wil rijden van een bushalte
-- Voetgangers de uitstappen bij een tram zonder stoep
+- Voetgangers die uitstappen bij een tram zonder stoep
 
 ### Uitvaartstoet
 
@@ -102,6 +102,7 @@
 
 # Voorbeeld vragen
 
+- Mag je keren op een kruispunt? Ja zolang je niemand hindert
 - Waarvan is de beslissing om in te halen afhankelijk? Het onderlinge snelheidsverschil en de ruimte tussen de voertuigen
 - Je ziet een ambulance met optische en geluidssignalen naderen. Mag je uitwijken naar de fietsstrook om de ambulance te laten passeren? Kijk naar de afbeelding als het niet anders kan dan wel, maar doe niet zomaar onnodig uitwijken.
 - Mag je over een verdrijvingsvlak rijden als de ambulance er langs moet? Nee

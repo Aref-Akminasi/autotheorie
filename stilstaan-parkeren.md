@@ -67,7 +67,6 @@
 - Bij een bushalte mag je niet stilstaan om te laden en lossen
 - Je mag niet stilstaan in een vluchthaven om het kaart te lezen, daar mag je alleen staan in geval van nood
 - Binnen een woonerf als je parkeervakken hebt dan mag je niet daarbuiten parkeren.
-- Je mag buiten de bebouwde kom in de berm en op de rijbaan parkeren als het geen voorrangsweg is.
 - Als je weet dat je op de plek zeker niet mag parkeren. En in de vraagstelling staat: mag je parkeren om een bericht op je telefoon te beantwoorden? Kies dan voor Nee omdat de vraagstelling het woordje 'parkeren' bevat.
 - Mag je de onverzekerde auto hier laten staan? Nee (Auto moet altijd verzekered zijn)
-- Mag je keren op een kruispunt? Ja zoland je niemand hindert
+
