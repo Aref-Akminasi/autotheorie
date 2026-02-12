@@ -21,6 +21,7 @@
 
 - Zware lading plaats je in het midden van de aanhangwagen.
 - Lading mag niet aan de voorkant van de aanhangwagen uitsteken
+- Lading van de zijkant mag max 20cm uitsteken van beide kanten
 - Steekt de lading van achteren meer dan 1m of van de zijkant meer dan 10cm dan moet je een rode strepen markeeringsbord op de lading plaatsen.
 - De rode strepen markeeringsbord op de lading plaatsen mag niet de kenteken bedekken
 - Je mag je lading altijd markeren met het bord, het is pas verplicht na 1m
