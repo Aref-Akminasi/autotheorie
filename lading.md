@@ -56,3 +56,4 @@
 - Kan de lading invloed hebben op de verlichting van de auto? Ja
 - Mogen er tijdens het rijden passagiers in de caravan plaats nemen? Nee
 - Hoe ver mag een fiets op een fietsendrager aan de zijkant van de auto uitsteken? Maximaal 20 cm
+- Mag je een aanhangwagen alleen in een parkeervak parkeren? Ja

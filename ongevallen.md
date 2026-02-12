@@ -23,6 +23,7 @@
 - Verplaats je auto niet
 - Verwijder de helm niet
 - Verplaats de slachtoffer niet
+- Bij bloeding drukken met kleding of handdoek
 - Als de slachtoffer begint te braken dan zet hem op zijn zijkant
 - Geef de slachtoffer geen eten of drinken ook geen water
 - Je wacht tot de hulpdiensten aanwezig zijn, je mag niet weg
