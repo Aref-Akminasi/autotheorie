@@ -67,6 +67,7 @@ Welke leeftijd had je toen je het rijbewijs haalde?
 
 ## Alcohol gebruik
 
+- Bij alcohol neemt je **reactievermogen af**
 - Een beginnend bestuurder mag maximaal 0.2 promille alcohol in bloed hebben (= 1 bier)
 - Een ervaren bestuurder mag maximaal 0.5 promille alcohol in bloed hebben (= 2 bier)
 - Het duurt 1.5 uur om in jouw bloed alcohol van 1 standaard glas alcohol af te breken
@@ -97,3 +98,4 @@ Welke leeftijd had je toen je het rijbewijs haalde?
 - Welk rijbewijs heb je nodig voor een motorvoertuig met een massa hoger dan 3500KG? Antwoord = Rijbewijs C
 - Welk rijbewijs heb je nodig voor het besturen van een voertuig met meer dan 8 passigeers? Antwoord = Rijbewijs D
 - Welk rijbewijs heb je nodig voor het besturen van een motor met een zijspan? Antwoord = Rijbewijs A
+- Gelden voor beginnende bestuurders strengere regels? Ja

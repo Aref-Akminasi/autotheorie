@@ -57,3 +57,8 @@
 
 - Een ruiter mag op de paard rijden in de berm en ook op de rijbaan
 - Als op de weg een 'ruiterspad' verkeersbord staat dan moet de ruiter alleen gebruik maken van de ruiterspad en niet van de rijbaan
+
+## Gehandicapvoertuig
+
+- bestuurder van gehandicapvoertuig mag op de fietsstrook
+- Volgensmij het is niet altijd 45km/u max snelheid voortuig

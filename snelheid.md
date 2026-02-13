@@ -70,3 +70,5 @@
 - Kun je file voorkomen door kort achter elkaar te rijden? Nee
 - Als je aan de afbeelding ziet dat je te maken hebt met heel slechte weer/file dan kies niet ervoor om met de max snelheid te rijden.
 - Kan je op de autoweg een tegenligger verwachten? Ja
+- Je versnelt van 40 km/u naar 80 km/u wat doet dit met je remafstand? Dat wordt 2 keer zo groot
+- Paarse streep = max 60 km/u

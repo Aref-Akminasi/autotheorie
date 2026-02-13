@@ -6,7 +6,7 @@
 
 - Dimlicht mag je altijd voeren
 - Is verplicht in de avond, nacht, en overdag bij slechte zicht door het weer
-- Mag wel in de tunnel gevoerd worden
+- Moet wel in de tunnel gevoerd worden
 - Moet je gebruiken in het bos
 
 ## Grootlicht
@@ -79,7 +79,8 @@
 - Volwassenen en kinderen groter dan 1.35m zijn verplicht om een gordel te dragen
 - Als de gordel tegen de hals komt, moet een zitverhoging worden gebruikt
 - Vanaf 12 jaar is een kind zelf verantwoordelijk voor het dragen van een gordel
-- Als de passigeer jonger is dan 18 en kleiner dan 1.35m dan moet hij in het kinderzitje systeem
+- Als de passigeer jonger is dan 18 en kleiner dan 1.35m dan **moet** hij in het kinderzitje systeem
+- Als de passigeer jonger is dan 18 en groter is dan 1.35m dan **mag** hij kinderzitje gebruiken om te voorkomen dat de gordel tegen de hals komt
 - Volwassenen die kleiner zijn dan 1.35 meter hoeven geen kinderzitje te gebruiken.
 
 ---
@@ -209,3 +210,4 @@
 - De uitlaat staat los van de auto voor je, mag je claxonneren? Ja
 - De auto voor je staat nog stil terwijl het verkeerslicht op groen staat. Mag je nu claxonneren? Nee (geen gevaarlijke situatie)
 - De zon staat laag aan de hemel. Moet je met verlichting rijden? Ja
+- Het is mistig. Mag je alleen met mistvoorlicht rijden zonder dimlicht te gebruiken? Ja

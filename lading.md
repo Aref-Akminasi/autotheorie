@@ -19,6 +19,7 @@
 
 ### Lading in de aanhangwagen
 
+- Aanhanger hoger dan 750kg moet rijachteruit verlichting hebben
 - Zware lading plaats je in het midden van de aanhangwagen.
 - Lading mag niet aan de voorkant van de aanhangwagen uitsteken
 - Lading van de zijkant mag max 20cm uitsteken van beide kanten
@@ -58,3 +59,5 @@
 - Mogen er tijdens het rijden passagiers in de caravan plaats nemen? Nee
 - Hoe ver mag een fiets op een fietsendrager aan de zijkant van de auto uitsteken? Maximaal 20 cm
 - Mag je een aanhangwagen alleen in een parkeervak parkeren? Ja
+- Je hebt een fietsdrager achterop je auto mee moet deze een eigen kentekenplaat hebben? Ja
+- Je auto is zwaar beladen, zet je je bandspanning nu hoger of lager? Hoger
