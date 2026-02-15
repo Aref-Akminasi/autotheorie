@@ -5,7 +5,7 @@
 ## Dimlicht
 
 - Dimlicht mag je altijd voeren
-- Is verplicht in de avond, nacht, en overdag bij slechte zicht door het weer
+- Is verplicht in de avond, en overdag bij slechte zicht door het weer
 - Moet wel in de tunnel gevoerd worden
 - Moet je gebruiken in het bos
 

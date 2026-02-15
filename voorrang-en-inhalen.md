@@ -109,12 +109,13 @@
 - Mag je uitwijken naar de busstrook om de politie met zwaailichten en sirenes voor te laten gaan? Nee
 - Achter je nadert een ambulance met optische en geluidssignalen. Mag je door rood licht rijden om ruimte te maken? Nee
 - Een auto wil de parkeerplaats bij een supermarkt verlaten en jij wilt de parkeerplaats oprijden. Wat is de veiligste optie? De auto voor laten gaan (omdat de in/uit rit small is)
-- Je rijdt in tunnel en er nadert een ambulance met lichten en signalen achter je, wat moet je doen? Rotonde door blijven rijden.
+- Je rijdt in rotonde en er nadert een ambulance met lichten en signalen achter je, wat moet je doen? Rotonde door blijven rijden.
 - Een smalle weg met jij en een vrachtwagen als tegenligger, wat moet je doen? Jij wijkt uit voor de vrachtwagen
 - De auto's geeft je geen ruimte om in te voegen, wat doe je? tijdig op de vluchtstrook blijven rijden (Niet remmen)
 - Op een 80 weg, stippenlijn bij tegenligger en doorgetrokken lijn bij mij, kan jij een inhalende tegenligger verwachten? Ja
 - Bij afbuigende voorrangsweg, bij afslaan moet je richting aangeven
-- Na de pijlen bij stoplichten mag je naar de ander kant van de blokmarkering
+- Na de pijlen bij stoplichten, mag je **WEL** naar de ander kant van de blokmarkering
+- Na de pijlen bij de uitvoegstrook op de snelweg, mag je **NIET** naar de ander kant van de blokmarkering
 - Belangrijke voorbeeld van rechts heeft voorrang
   ![Voorbeeld van rechts](./images/65.png)
 - Belangrijke voorbeeld, als iemand van rechts komt, maar dat jij niet hoeft te wachten:

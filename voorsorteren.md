@@ -42,5 +42,6 @@
 
 - 300m op uitvoegen bij een autosnelweg (en richting uitzetten als de blokmarkering voorbij is)
 - 200m afslaan op een autoweg
+- 200m op een 50–80 km/u weg
 - 100m afslaan op 50km/u weg binnen de bebouwde kom
 - 50m afslaan binnen woonerf
