@@ -37,7 +37,7 @@
 ### Tram
 
 - Tram krijgt op een gelijkwaardigekruispunt altijd voorrang
-- Tram stopt voor haaitanden en zebrapad
+- Tram stopt voor haaitanden en zebrapad en stopbord
 
 ### Voorrangsvoertuigen
 
