@@ -3,7 +3,6 @@
 # Milieu
 
 - Laat nooit de motor draaien als je langer stil staat dan 1 minuut.
-- In Milieuzone mogen diesel auto's met emissieklasse 3 of lager niet in (auto's die gebruiken andere soort brandstoffen mogen hier gewoon inrijden)
 
 # Voorbeeld Vragen
 
