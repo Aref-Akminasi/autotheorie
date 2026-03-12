@@ -46,10 +46,6 @@
 - De douane hebben zwaalichten die geel zijn en niet blauw en krijgen geen voorrang wanneer zij hun zwaailichten voeren. Enkel blauwe zwaailichten moet je voor laten gaan.
 - Dierenambulance die gele knipperlichten is geen voorrangsvoertuig
 
-### Als je niet kan doorrijden
-
-- Als je rechtdoor wil en een tegenliger die naar links moet. dan heb je voorrang, maar als je niet kan rijden door file dan moet je ervoor kiezen om voorrang te geven aan de tegenligger.
-
 ## Bijzondere Manoeuvres (Laat dan alle weggebruikers voor)
 
 - Laat dan alle weggebruikers voor bij:
