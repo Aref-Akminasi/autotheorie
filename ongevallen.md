@@ -43,6 +43,11 @@
 - Sla de zijruit in het hoek (vooral onderhoeken), dan breekt hij snel
 - Als de zijruit niet breekt, sla de achterruit
 
+## Dashbord Symbolen
+
+- Brandt een waarschuwingssymbool oranje? Dan mag je nog doorrijden.
+- Brandt een waarschuwingssymbool rood? Dan moet je stoppen.
+
 # Voorbeeld Vragen
 
 - Je bent betrokken bij een aanrijding met lichte schade. Waar moet je het schadeformulier invullen? Op een parkeerplaats

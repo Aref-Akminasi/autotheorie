@@ -31,8 +31,3 @@
 4. De verkeerstekens (bijv haaietanden)
 
 Voorbeeld: je komt een kruising tegen en daar staat het bord 'STOP' en stoplicht met groen licht, dan moet je niet stoppen.
-
-# Dashbord Symbolen
-
-- Brandt een waarschuwingssymbool oranje? Dan mag je nog doorrijden.
-- Brandt een waarschuwingssymbool rood? Dan moet je stoppen.
