@@ -2,7 +2,6 @@
 
 # Voorsorteren
 
-
 ## Invoegen autosnelweg
 
 - Eerst snelheid maken en dan invoegen
@@ -19,7 +18,6 @@
 - Zoveel mogelijk rechts op de fietssuggestiestrook met een onderbroken streep, je mag zelfs erop rijden de hele tijd
 - Voorsorteren bij een fietsstrook met een onderbroken streep: je mag wel erop voorsortren. Als je fietsers handert dan moet je tegen de strepen.
 - Zoveel mogelijk tegen de streep van een fietsstrook met een doorgetrokken streep (je mag niet in dat geval op de fietsstrook zelf staan)
-- Bij een fietsstrook met onderbroken streep als je fietsen hindert dan moet je naast de fietsstrook voorsorteren tegen de onderbroken streep
 
 ## Rotonde
 
