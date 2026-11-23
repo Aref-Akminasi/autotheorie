@@ -188,7 +188,7 @@
 ## Aquaplanning
 
 - Wat moet je doen bij het rijden als je last krijgt van aquaplanning? Antwoord = Gas loslaten
-- Brdere banden hebben meer kans op aquaplanning
+- Bredere banden hebben meer kans op aquaplanning
 - Waar is de kans op aquaplanning het grootst? Antwoord = op een wegdek met spoorvorming.
 
 # Spoorvorming

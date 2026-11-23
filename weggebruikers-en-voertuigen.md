@@ -61,5 +61,5 @@
 
 ## Gehandicapvoertuig
 
-- bestuurder van gehandicapvoertuig mag op de fietsstrook
+- bestuurder van gehandicapvoertuig mag ook op de fietsstrook
 - Volgensmij het is niet altijd 45km/u max snelheid voortuig

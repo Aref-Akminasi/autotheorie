@@ -77,7 +77,7 @@ Welke leeftijd had je toen je het rijbewijs haalde?
 
 - Heeft het medecijn een gele sticker dan is het afgeraden om te gaan rijden
 - Heeft het medecijn een rode sticker dan is het verboden om te gaan rijden
-- Je gebruikt slaap- en kalmeringsmiddelen. Kan je huisarts deze medicatie voorschrijven met minder invloed op je rijgedrag? Deze medicijnen hebben bijwerkingen waardoor je (tijdelijk) niet mag autorijden.
+- Je gebruikt slaap- en kalmeringsmiddelen. Kan je huisarts deze medicatie voorschrijven met minder invloed op je rijgedrag? Nee, deze medicijnen hebben bijwerkingen waardoor je (tijdelijk) niet mag autorijden.
 
 ## Straffen
 
@@ -98,4 +98,4 @@ Welke leeftijd had je toen je het rijbewijs haalde?
 - Welk rijbewijs heb je nodig voor een motorvoertuig met een massa hoger dan 3500KG? Antwoord = Rijbewijs C
 - Welk rijbewijs heb je nodig voor het besturen van een voertuig met meer dan 8 passigeers? Antwoord = Rijbewijs D
 - Welk rijbewijs heb je nodig voor het besturen van een motor met een zijspan? Antwoord = Rijbewijs A
-- Gelden voor beginnende bestuurders strengere regels? Ja
+- Gelden voor beginnende bestuurders strengere regels? Ja (zoals bijvoorbeeld alcohol limiet)

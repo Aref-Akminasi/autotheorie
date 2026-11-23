@@ -110,8 +110,8 @@
 - De auto's geeft je geen ruimte om in te voegen, wat doe je? tijdig op de vluchtstrook blijven rijden (Niet remmen)
 - Op een 80 weg, stippenlijn bij tegenligger en doorgetrokken lijn bij mij, kan jij een inhalende tegenligger verwachten? Ja
 - Bij afbuigende voorrangsweg, bij afslaan moet je richting aangeven
-- Na de pijlen bij stoplichten, mag je **WEL** naar de ander kant van de blokmarkering
-- Na de pijlen bij de uitvoegstrook op de snelweg, mag je **NIET** naar de ander kant van de blokmarkering
+- Na het passeren bij stoplichten, mag je **WEL** naar de ander kant van de blokmarkering
+- Na het passeren bij de uitvoegstrook op de snelweg, mag je **NIET** naar de ander kant van de blokmarkering
 - Belangrijke voorbeeld van rechts heeft voorrang
   ![Voorbeeld van rechts](./images/65.png)
 - Belangrijke voorbeeld, als iemand van rechts komt, maar dat jij niet hoeft te wachten:
