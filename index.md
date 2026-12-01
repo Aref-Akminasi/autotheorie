@@ -25,3 +25,5 @@
 - [Lading](./lading.md)
 
 - [Milieu](./milieu.md)
+
+- [Samenvatting](./samenvatting.md)
